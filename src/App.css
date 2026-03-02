@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+
+
+.swiper-pagination {
+    display: none !important;
+}
